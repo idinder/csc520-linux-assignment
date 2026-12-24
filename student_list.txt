@@ -1,0 +1,7 @@
+A123456,Group 1
+A123457,Group 1
+
+C345678,Group 2
+B234567,Group 3
+this line is malformed
+D456789,Group 4
